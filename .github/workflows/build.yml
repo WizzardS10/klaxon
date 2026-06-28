@@ -3,7 +3,7 @@ name: Build APK
 
 on:
   push:
-    branches: [ master ]
+    branches: [ master, modernize-android-build ]
   pull_request:
     branches: [ modernize-android-build ]
 
